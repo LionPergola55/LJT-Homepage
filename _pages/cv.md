@@ -1,64 +1,51 @@
 ---
 layout: archive
-title: "CV"
+title: 'CV'
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+# Junteng Liu
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Contact
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+- Email: [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
+- GitHub: [Vicent0205](https://github.com/Vicent0205)
+- Google Scholar: [https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
+- X (Twitter): @junteng88716710
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+## Education
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024-Present
+  - First-year PhD candidate at HKUST NLP Group
+  - Supervisor: Professor Junxian He
+- **B.Eng.**, Shanghai Jiao Tong University, 2020-2024
+  - Graduated in June 2024
+- **Award:** Zhiyuan Honor Scholarship, Shanghai Jiao Tong University
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## Research Experience
+
+- **Research Intern**, MINIMAX, February 2025-Present
+- **Research Intern**, Tencent WXG, June 2024-September 2024
+  - Advisor: Zifei Shan
+- **Research Intern**, Shanghai AI Lab, June 2023-December 2023
+  - Advisor: Prof. Yu Cheng
+
+## Skills and Research Interests
+
+- Natural Language Processing
+- Machine Learning
+- LLM Reasoning and Reinforcement Learning
+- Hallucination in Vision-Language Models
+- LLM Truthfulness and Interpretability
+
+## Publications
+
+1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025) — First author, Arxiv.
+2. **On the Perception Bottleneck of VLMs for Chart Understanding** (2025) — First author, Arxiv.
+3. **On the Universal Truthfulness Hyperplane Inside LLMs** (2024) — First author, EMNLP 2024.
+4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (2024) — Co-author, ICML 2024.
+5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (2023) — Co-author, NeurIPS 2023.
+6. **Composing Parameter-Efficient Modules with Arithmetic Operations** (2023) — Co-author, NeurIPS 2023.
